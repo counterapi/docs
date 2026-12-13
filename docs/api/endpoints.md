@@ -26,6 +26,7 @@ Our original API, **no longer available**:
 ## Choosing the Right Version
 
 - **All projects** should use [V2 endpoints](endpoints/v2.md) — it is the only available version.
+- [Reachloom: find backlinks and product mentions](https://reachloom.app) helps us find backlinks and product mentions.
 
 For more information about rate limits, see our [Rate Limits](rate-limit.md) documentation.
 
